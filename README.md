@@ -167,7 +167,7 @@ WinterDesk сам проверяет новые версии на этой ст�
   </tr>
   <tr>
     <td width="96" align="center"><a href="https://nikolinioff.github.io/CleanDesk/"><img src="docs/assets/cleandesk-128.png" width="80" height="80" alt="CleanDesk"></a></td>
-    <td><a href="https://nikolinioff.github.io/CleanDesk/"><b>CleanDesk</b></a><br>Порядок в «Загрузках» и очистка диска: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.<br><sub><a href="https://nikolinioff.github.io/CleanDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/CleanDesk">GitHub</a></sub></td>
+    <td><a href="https://nikolinioff.github.io/CleanDesk/"><b>CleanDesk</b></a><br>Порядок в «Загрузках», очистка диска и обслуживание Windows: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.<br><sub><a href="https://nikolinioff.github.io/CleanDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/CleanDesk">GitHub</a></sub></td>
   </tr>
 </table>
 
