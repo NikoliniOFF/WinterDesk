@@ -165,10 +165,6 @@ WinterDesk сам проверяет новые версии на этой ст�
     <td width="96" align="center"><a href="https://nikolinioff.github.io/IslandDesk/"><img src="docs/assets/islanddesk-128.png" width="80" height="80" alt="IslandDesk"></a></td>
     <td><a href="https://nikolinioff.github.io/IslandDesk/"><b>IslandDesk</b></a><br>«Динамический остров» для Windows: музыка, громкость, таймер, загрузки и уведомления в живой пилюле вверху экрана.<br><sub><a href="https://nikolinioff.github.io/IslandDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/IslandDesk">GitHub</a></sub></td>
   </tr>
-  <tr>
-    <td width="96" align="center"><a href="https://nikolinioff.github.io/CleanDesk/"><img src="docs/assets/cleandesk-128.png" width="80" height="80" alt="CleanDesk"></a></td>
-    <td><a href="https://nikolinioff.github.io/CleanDesk/"><b>CleanDesk</b></a><br>Порядок в «Загрузках», очистка диска и обслуживание Windows: раскладывает старые файлы по папкам, находит временные файлы и кэш — с предпросмотром и отменой.<br><sub><a href="https://nikolinioff.github.io/CleanDesk/">Сайт</a> · <a href="https://github.com/NikoliniOFF/CleanDesk">GitHub</a></sub></td>
-  </tr>
 </table>
 
 ## 💻 Системные требования
